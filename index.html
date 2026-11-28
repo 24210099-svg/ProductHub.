@@ -1,26 +1,90 @@
+
 <!DOCTYPE html>
 <html lang="id">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Harga Produk</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ProductHub - Jelajahi Produk</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1>Harga Produk</h1>
-  <div class="bar">
-  <input id="cari" type="search" placeholder="Cari produk atau toko…">
-  <select id="urut">
-    <option value="">Urutkan</option>
-    <option value="murah">Harga termurah</option>
-    <option value="mahal">Harga termahal</option>
-    <option value="baru">Terbaru</option>
-  </select>
-</div>
-  <div id="hasil">Memuat…</div>
-  <p style="text-align:center;font-size:.8rem;color:#666">
-  Sumber data: Open Prices, Open Food Facts (lisensi ODbL)
-</p>
+
+  <aside class="sidebar">
+    <h2>🛍️ ProductHub</h2>
+    <nav>
+      <a href="#" class="active">Dasbor</a>
+      <a href="#produk">Semua Produk</a>
+    </nav>
+    <p class="sidebar-footer">Penjelajah Produk v1.0</p>
+  </aside>
+
+  <main class="main-content">
+
+    <header class="topbar">
+      <div>
+        <h1>Jelajahi Produk</h1>
+        <p>Temukan berbagai produk favoritmu dengan mudah.</p>
+      </div>
+      <span class="status">● API Terhubung</span>
+    </header>
+
+    <section class="stats">
+      <div class="stat-card">
+        <p>Total Produk</p>
+        <h2 id="totalProduk">0</h2>
+      </div>
+
+      <div class="stat-card">
+        <p>Total Kategori</p>
+        <h2 id="totalKategori">0</h2>
+      </div>
+
+      <div class="stat-card">
+        <p>Sumber Data</p>
+        <h2>Open API</h2>
+      </div>
+    </section>
+
+    <section id="produk" class="product-section">
+      <div class="section-heading">
+        <div>
+          <h2>Daftar Produk</h2>
+          <p>Data produk dari DummyJSON API</p>
+        </div>
+      </div>
+
+      <div class="toolbar">
+        <input
+          type="text"
+          id="cari"
+          placeholder="Cari nama produk..."
+        >
+
+        <select id="kategori">
+          <option value="">Semua Kategori</option>
+        </select>
+
+        <select id="urut">
+          <option value="default">Urutan Default</option>
+          <option value="murah">Harga Termurah</option>
+          <option value="mahal">Harga Termahal</option>
+          <option value="rating">Rating Tertinggi</option>
+        </select>
+      </div>
+
+      <p id="jumlahProduk">Memuat produk...</p>
+
+      <div id="hasil" class="product-grid">
+        Memuat data produk...
+      </div>
+    </section>
+
+    <footer>
+      ProductHub © 2026 | Didukung oleh DummyJSON API
+    </footer>
+
+  </main>
+
   <script src="script.js"></script>
 </body>
 </html>
